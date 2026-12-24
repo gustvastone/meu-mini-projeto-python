@@ -1,59 +1,52 @@
-# Gerenciador de Tarefas (CLI) 🐍🗂
+# Gerenciador de Tarefas — Python CLI
 
-Um gerenciador de tarefas simples feito em Python no terminal (CLI), desenvolvido para treinar lógica de programação, estruturas de dados, funções e versionamento com Git/GitHub.
+![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white)
+![Projeto de estudo](https://img.shields.io/badge/Status-Projeto%20de%20estudo-312E53?style=flat-square)
 
-Este é um projeto de estudo criado por mim (Gustavo ❤‍🔥) para melhorar meu raciocínio lógico e minha organização em Python.
+Gerenciador de tarefas no terminal (CLI), criado para praticar lógica de programação, estruturas de dados, funções e versionamento com Git.
 
----
+## Funcionalidades
 
-## 🚀 Funcionalidades
+- Cadastro de tarefas com ID sequencial e status pendente ou concluído.
+- Listagem de tarefas.
+- Busca parcial e filtro exato por título, ignorando acentos e maiúsculas/minúsculas.
+- Atualização de status e remoção por ID.
+- Validação de status e entradas numéricas.
 
-O sistema permite:
+## Como executar
 
-### ✔ Criar tarefas
-- Cada tarefa recebe um *ID automático*
-- Campos:
-  - id
-  - titulo
-  - status (pendente ou concluído)
-
-### ✔ Listar tarefas
-Mostra todas as tarefas no formato:
-### ✔ Buscar tarefas (parte do título)
-- Busca mesmo com acento diferente ou maiúsculas/minúsculas.
-
-### ✔ Filtrar tarefas (título exato)
-- Mostra apenas tarefas cujo título bate exatamente.
-
-### ✔ Atualizar status
-- Atualiza o status de uma tarefa usando o ID.
-
-### ✔ Remover tarefas
-- Deleta uma tarefa pelo ID.
-
-### ✔ Sair do programa
-- Encerra o sistema com uma mensagem simpática 😌
-
----
-
-## 🧠 Tecnologias e conceitos usados
-
-- *Python 3.x*
-- Listas
-- Dicionários
-- Funções
-- Loops (for, while)
-- Condicionais (if/elif/else)
-- IDs automáticos
-- Normalização de texto com unicodedata
-- Criação de um mini-sistema no terminal
-- Git + GitHub (versionamento)
-
----
-
-## 📦 Como rodar o projeto
-
-1. Clone o repositório:
+Requisitos: Python 3 e Git (caso prefira clonar o repositório). O programa utiliza apenas a biblioteca padrão do Python.
 
 ```bash
 git clone https://github.com/gustvastone/meu-mini-projeto-python.git
+cd meu-mini-projeto-python
+python gerenciador_tarefas_cli.py
+```
+
+No Windows, também é possível usar `py gerenciador_tarefas_cli.py`.
+
+## Menu
+
+```text
+[1] Adicionar tarefa
+[2] Listar tarefas
+[3] Buscar tarefas por titulo
+[4] Filtrar tarefas por titulo
+[5] Atualizar status de uma tarefa
+[6] Remover tarefa
+[0] Sair
+```
+
+Experimente cadastrar uma tarefa, listar pelo menu e alterar seu status usando o ID exibido.
+
+## Conceitos praticados
+
+Listas, dicionários, funções, laços, condicionais, tratamento de exceções, compreensão de listas e normalização de texto com `unicodedata`.
+
+## Limitações e próximos passos
+
+Os dados ficam em memória e são descartados quando o programa termina. Possíveis melhorias: persistência em JSON, validação adicional de títulos e testes automatizados.
+
+## Autor
+
+Gustavo Rodrigues — [GitHub](https://github.com/gustvastone) · [HMR Lab](https://www.instagram.com/gustavohmr.lab/)
